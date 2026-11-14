@@ -1,0 +1,6 @@
+{
+  "name": "NumberNest – Global Virtual Numbers & Instant SMS Verification",
+  "description": "Premium global marketplace for virtual phone numbers, instant OTP verification, real-time SMS inbox, developer APIs, and native mobile apps across 180+ countries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
